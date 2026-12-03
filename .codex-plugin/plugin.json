@@ -1,6 +1,6 @@
 {
   "name": "iva-mcu-ios-arch",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Разбор, проектирование и ревью модулей IVA MCU iOS: «Мрак в Моделях», Platform, подмодули и Slot.",
   "author": {
     "name": "IVA MCU iOS"
@@ -10,12 +10,12 @@
     "displayName": "IVA MCU iOS Architecture",
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/icon.png",
-    "shortDescription": "Модули IVA MCU iOS, подмодули и Slot",
+    "shortDescription": "Мрак в Моделях, Platform и Slot",
     "category": "Developer Tools",
     "defaultPrompt": [
-      "Объясни, как собран I12ContactAdd и что делает его Slot",
-      "Помоги разложить экран по подмодулям IVA MCU iOS",
-      "Проверь архитектуру текущих изменений в messenger"
+      "Объясни «Мрак в Моделях» и покажи путь события через модуль",
+      "Спроектируй модуль, его подмодули и точку композиции",
+      "Проверь архитектуру текущих изменений по исходникам"
     ]
   }
 }
