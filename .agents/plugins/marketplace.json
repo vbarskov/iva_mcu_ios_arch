@@ -1,0 +1,20 @@
+{
+  "name": "iva-architecture-local",
+  "interface": {
+    "displayName": "IVA — архитектура"
+  },
+  "plugins": [
+    {
+      "name": "iva-mcu-ios-arch",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
