@@ -1,6 +1,6 @@
 {
   "name": "iva-mcu-ios-arch",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Разбор, проектирование и ревью модулей IVA MCU iOS: «Мрак в Моделях», Platform, подмодули и Slot.",
   "author": {
     "name": "IVA MCU iOS"
